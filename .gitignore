@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Obsidian per-device state (keep the rest of .obsidian if you like)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Secrets: never commit these
+.env
+*.pem
+*.key
+*credentials*
+*accessKeys*.csv
+*_accessKeys.csv
+.aws/
+*.tfstate
+*.tfstate.backup
